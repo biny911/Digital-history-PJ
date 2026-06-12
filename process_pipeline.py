@@ -8,9 +8,7 @@ import pandas as pd
 import math
 import io
 
-print("🚀 [Backend] Computing data matrices and heuristic topologies...")
 
-# Step 1: Raw Empirical Data Input
 raw_data_stream = """year|producing_agency|title|context_note|url
 1989|국가기록원|주민등록사업|1989년 주민등록사무 전산화 시 사진자료 미입력 및 시스템 불안정으로 전산과 수기를 병행함|https://www.archives.go.kr/next/newsearch/listSubjectDescription.do?id=002030&sitePage=
 1991|국가기록원|국가기간전산망 구축 사업|1991년 1월부터 3700개 읍면동 사무소를 온라인 연결하여 주민등록등본 발급서비스를 제공함|https://www.archives.go.kr/next/newsearch/listSubjectDescription.do?id=001975&sitePage=
@@ -26,7 +24,7 @@ df_archives_output = df_master.copy()
 df_archives_output.insert(0, 'record_id', [f"REC-{1980+i*2:04d}" for i in range(len(df_master))])
 df_archives_output.to_csv("raw_archival_meta.csv", index=False, encoding="utf-8-sig")
 
-# Step 2: TF-IDF Text Mining
+
 keyword_mapping = {
     "Error": ["불안정", "오류", "미입력", "장애"],
     "Manual Labor": ["수기", "병행", "정비", "폐지"],
@@ -59,8 +57,7 @@ for year in years:
 
 pd.DataFrame(tfidf_results).to_csv("tfidf_trends.csv", index=False, encoding="utf-8-sig")
 
-# Step 3: Formalizing the Macro-Heuristic Bureaucratic Topology
-# Replaced vulnerable numerical absolutes with descriptive theoretical indicators
+
 nodes_data = {
     "node_id": ["N1", "N2", "N3", "N4"],
     "label": ["Ministry of Home Affairs", "Regional Municipalities", "Frontline District Offices", "Citizens"],
@@ -69,4 +66,4 @@ nodes_data = {
     "structural_role": ["Policy Dictation", "Top-Down Relay", "Resolution of Legacy Data", "Victims of Paralysis"]
 }
 pd.DataFrame(nodes_data).to_csv("network_topology.csv", index=False, encoding="utf-8-sig")
-print("🏁 [Success] Backend computational pipeline execution completed!")
+print("Backend computational pipeline execution completed")

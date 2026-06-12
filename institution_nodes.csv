@@ -1,0 +1,5 @@
+﻿node_id,label,category,degree,betweenness_centrality,roles
+N001,내무부,Central,4,4.5,최상위 지시 및 실적 압박 (명령권자)
+N002,지방자치단체,Local,3,1.5,중앙의 압박을 동사무소로 전달 (매개자)
+N003,동사무소,Frontline,3,0.0,GIGO 결함과 민원을 육체 노동으로 수습 (병목 흡수처)
+N005,국민,End-User,2,0.0,전산 오류의 실질적 피해자

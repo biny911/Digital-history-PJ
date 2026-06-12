@@ -1,0 +1,5 @@
+﻿node_id,label,betweenness_centrality,friction_absorption_index,structural_role
+N1,Ministry of Home Affairs,Highest (Monopoly),Minimal,Policy Dictation
+N2,Regional Municipalities,Medium (Relay),Moderate,Top-Down Relay
+N3,Frontline District Offices,Lowest (Zero Routing),Maximum (Absorber),Resolution of Legacy Data
+N4,Citizens,Lowest (End-User),N/A,Victims of Paralysis
